@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+diffusers
+accelerate
+opencv-python
+imageio
+moviepy
+pillow
+bitsandbytes
+pykan
